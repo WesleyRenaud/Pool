@@ -1,0 +1,6 @@
+__pycache__
+_phylib.so
+libphylib.so
+phylib_wrap.o
+phylib.o
+.DS_Store
