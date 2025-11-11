@@ -1,5 +1,15 @@
-## Resources
+### Pool
 
+## How to use Project
+'''
+make
+python3 server.py <port no.>
+'''
+
+ - vist http://localhost:<port no>/home_page.html
+
+
+## Resources
 
  ~ A2
 
